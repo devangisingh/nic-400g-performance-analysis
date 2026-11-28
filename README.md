@@ -51,7 +51,6 @@ src/parse_logs.py          parse neper / netperf / perftest / SPDK logs into cle
 src/compare_builds.py      average runs, compare with last working build, apply ±5%
   -> src/excel_reports.py  one Excel workbook per area
   -> notebooks/            one analysis notebook per area
-  -> powerbi/              dashboard guide, one page per area
 ```
 
 ## Excel reports
@@ -82,13 +81,12 @@ python run_all.py
 ├── data/clean/    parsed runs, comparisons, verdicts
 ├── notebooks/     01_LAN, 02_RDMA, 03_NVMe_TCP
 ├── reports/       Excel reports
-├── powerbi/       dashboard guide
 └── figures/
 ```
 
 ## Tools
 
-Bash, Python (pandas, NumPy, Matplotlib, Seaborn, openpyxl), Excel, Power BI, Jupyter
+Bash, Python (pandas, NumPy, Matplotlib, Seaborn, openpyxl), Excel, Jupyter
 
 ---
 Devangi Singh · [LinkedIn](https://www.linkedin.com/in/devangi-singh-b53743181) · MIT Licence
