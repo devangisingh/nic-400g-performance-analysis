@@ -1,0 +1,17 @@
+Initializing NVMe Controllers
+Attached to NVMe over Fabrics controller at 192.168.100.2:4420: nqn.2016-06.io.spdk:cnode1
+Associating TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 with lcore 0..7
+Initialization complete. Launching workers.
+========================================================================================================================
+                                                                                                Latency(us)
+Device Information                                                              :        IOPS      MiB/s    Average        min        max
+TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 from core  0 :   441081.67    3445.95      73.14      13.30     778.76
+TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 from core  1 :   435644.73    3403.47      74.08      13.30     778.76
+TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 from core  2 :   435025.13    3398.63      72.77      13.30     778.76
+TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 from core  3 :   435494.66    3402.30      72.58      13.30     778.76
+TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 from core  4 :   437024.78    3414.26      73.27      13.30     778.76
+TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 from core  5 :   429704.11    3357.06      72.57      13.30     778.76
+TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 from core  6 :   434117.12    3391.54      73.65      13.30     778.76
+TCP  (addr:192.168.100.2 subnqn:nqn.2016-06.io.spdk:cnode1) NSID 1 from core  7 :   444136.12    3469.81      72.26      13.30     778.76
+========================================================================================================================
+Total                                                                           :  3496639.74   27317.50      73.21      13.30     778.76

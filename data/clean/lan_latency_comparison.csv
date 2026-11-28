@@ -1,0 +1,11 @@
+build_id,baseline_build,msg_size_bytes,metric,better_when,baseline_value,value,runs,cv_pct,change_pct,impact_pct,status
+B1002,B1001,1,mean_latency_us,lower,11.3,12.2533,3,0.5,8.44,-8.44,FAIL
+B1002,B1001,64,mean_latency_us,lower,11.6767,12.4767,3,0.57,6.85,-6.85,FAIL
+B1002,B1001,512,mean_latency_us,lower,12.4633,12.3967,3,2.06,-0.53,0.53,PASS
+B1002,B1001,1024,mean_latency_us,lower,13.2033,13.3333,3,0.98,0.98,-0.98,PASS
+B1002,B1001,4096,mean_latency_us,lower,16.8467,16.85,3,0.27,0.02,-0.02,PASS
+B1003,B1001,1,mean_latency_us,lower,11.3,11.6667,3,0.13,3.24,-3.24,PASS
+B1003,B1001,64,mean_latency_us,lower,11.6767,11.9367,3,1.6,2.23,-2.23,PASS
+B1003,B1001,512,mean_latency_us,lower,12.4633,12.5933,3,2.01,1.04,-1.04,PASS
+B1003,B1001,1024,mean_latency_us,lower,13.2033,13.2867,3,0.72,0.63,-0.63,PASS
+B1003,B1001,4096,mean_latency_us,lower,16.8467,16.9633,3,1.58,0.69,-0.69,PASS

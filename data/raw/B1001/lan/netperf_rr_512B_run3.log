@@ -1,0 +1,3 @@
+MIGRATED TCP REQUEST/RESPONSE TEST from 0.0.0.0 (0.0.0.0) port 0 AF_INET to 192.168.100.2 () port 0 AF_INET : first burst 0
+Mean Latency Microseconds,Throughput,Throughput Units
+12.52,79870.33,Trans/s

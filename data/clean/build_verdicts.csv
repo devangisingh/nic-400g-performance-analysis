@@ -1,0 +1,11 @@
+area,test_group,build_id,baseline_build,checks,pass,fail,review,worst_impact_pct,verdict
+LAN,lan_throughput,B1002,B1001,114,107,7,0,-9.45,FAIL
+LAN,lan_throughput,B1003,B1001,114,114,0,0,-1.59,PASS
+LAN,lan_latency,B1002,B1001,5,3,2,0,-8.44,FAIL
+LAN,lan_latency,B1003,B1001,5,5,0,0,-3.24,PASS
+RDMA,rdma_bw,B1002,B1001,69,61,8,0,-12.07,FAIL
+RDMA,rdma_bw,B1003,B1001,69,63,0,6,-2.68,PASS (review gains)
+RDMA,rdma_lat,B1002,B1001,69,62,7,0,-7.86,FAIL
+RDMA,rdma_lat,B1003,B1001,69,69,0,0,-4.24,PASS
+NVMe/TCP,nvme_tcp,B1002,B1001,64,56,8,0,-12.73,FAIL
+NVMe/TCP,nvme_tcp,B1003,B1001,64,64,0,0,-1.54,PASS

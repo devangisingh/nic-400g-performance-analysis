@@ -1,0 +1,8 @@
+num_threads=32
+num_flows=100
+test_length=60
+max_pacing_rate=0
+mtu=5120
+num_transactions=2761569
+throughput_Mbps=378297.24
+local_cpu_util=45.43

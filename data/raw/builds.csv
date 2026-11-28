@@ -1,0 +1,4 @@
+build_id,build_role,build_date,driver_version,firmware_version,change_note
+B1001,Last working build,2026-10-05,2.4.10,1.12.0,Baseline for comparison
+B1002,New build,2026-10-19,2.4.12,1.12.2,Dev push: TX ring rework + RDMA read path + NVMe/TCP write path changes
+B1003,Fix build,2026-11-02,2.4.13,1.12.3,Fixes for B1002 regressions

@@ -1,0 +1,16 @@
+num_threads=10
+num_flows=10
+test_length=60
+max_pacing_rate=0
+mtu=5120
+num_transactions=1994143
+throughput_Mbps=273170.35
+local_cpu_util=14.81
+num_threads=10
+num_flows=10
+test_length=60
+max_pacing_rate=0
+mtu=5120
+num_transactions=1976548
+throughput_Mbps=270760.12
+local_cpu_util=14.17

@@ -1,0 +1,7 @@
+build_id,area,log_file,reason
+B1001,LAN,neper_bidir_T4_F80_run2.log,connect: Connection refused
+B1001,LAN,neper_rx_T4_F10_run3.log,connect: Connection refused
+B1003,LAN,neper_bidir_T6_F8_run2.log,connect: Connection refused
+B1003,LAN,neper_rx_T14_F100_run2.log,connect: Connection refused
+B1003,LAN,neper_tx_T10_F80_run3.log,connect: Connection refused
+B1003,LAN,neper_tx_T6_F16_run1.log,connect: Connection refused
